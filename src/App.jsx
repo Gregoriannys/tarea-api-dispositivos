@@ -4,7 +4,7 @@ function App() {
 
   const [vista, setVista] = useState('listar');
 
-
+  //Comentario para prueba de git
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [mensajeExito, setMensajeExito] = useState('');
@@ -30,7 +30,7 @@ function App() {
   // 5. Estados para DELETE (Eliminar)
   const [deleteId, setDeleteId] = useState('');
 
-  // Estado para activar el feedback visual rojo/verde de Bootstrap
+  //Formulario 
   const [formEnviado, setFormEnviado] = useState(false);
 
   const API_URL = 'https://api.restful-api.dev/objects';
